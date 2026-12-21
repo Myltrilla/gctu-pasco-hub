@@ -1,0 +1,6 @@
+body { font-family: Arial; background: #f2f2f2; margin: 0; padding: 20px; }
+header { background: #0a2a5e; color: white; padding: 30px; text-align: center; border-radius: 10px; }
+header input { width: 80%; padding: 12px; border-radius: 8px; border: none; margin-top: 15px; }
+.grid { display: flex; flex-wrap: wrap; gap: 10px; }
+button { padding: 12px 18px; border: none; background: white; border-radius: 8px; cursor: pointer; font-weight: bold; }
+button:hover { background: #ffd700; }
